@@ -1,6 +1,7 @@
 ### Basics
 - [[Home]]
 - [[Installation]]
+    - [[Step-by-Step Instructions]]
     - [[Mac]]
     - [[Linux Setup]]
     - [[Windows Setup]]
