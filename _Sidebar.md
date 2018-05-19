@@ -6,6 +6,7 @@
     - [[Linux Setup]]
     - [[Windows Setup]]
     - [[Docker Setup]]
+- [[Running Dev Server]]
 - [[Database Interactions]]
 - [[Troubleshooting]]
 - [[Heroku Deployment]]
