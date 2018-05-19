@@ -9,6 +9,6 @@ We will be using [pipenv](http://pipenv.org/), the official package manager for 
 
 If you have Windows, visit [here](./docs/WSL-setup.md) for setup instructions. 
 
-If you have Linux, follow the step-by-step instructions, replacing `brew` with whatever the default package manager is (ex: `yum` for Fedora and `apt-get` for Ubuntu)
+If you have Linux, follow the [step-by-step instructions](https://github.com/tko22/flask-boilerplate/wiki/Step-by-Step-Setup), replacing `brew` with whatever the default package manager is (ex: `yum` for Fedora and `apt-get` for Ubuntu)
 
-If you have a Mac, you can either run the setup script or follow the step by step instructions/
+If you have a Mac, you can either run the setup script or follow the [step by step instructions](https://github.com/tko22/flask-boilerplate/wiki/Step-by-Step-Setup).
