@@ -4,7 +4,7 @@ For development, you may can choose whether to use Docker or not to setup and ru
 If you are using Docker, visit [here](#docker-setup). 
 
 If you are not using Docker, the instructions to setup are in the next section.
-# Regular Setup
+## Regular Setup
 We will be using [pipenv](http://pipenv.org/), the official package manager for Python. It will manage dependencies and virtual environments for your project. For a better understanding and list of commands you can use with pipenv, look into the [official documenation](http://pipenv.org/).
 
 If you have Windows, visit [here](./docs/WSL-setup.md) for setup instructions. 
