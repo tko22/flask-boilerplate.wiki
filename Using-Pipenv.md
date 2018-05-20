@@ -1,6 +1,6 @@
-This boilerplate uses pipenv as the default package manager. You may use [pip](https://github.com/tko22/flask-boilerplate/wiki/Using-Pip) if you'd like to. The official docs for pipenv are [here](https://docs.pipenv.org/). However, we will provide a commonly used commands here.
+This boilerplate uses [pipenv](https://docs.pipenv.org/basics/#example-pipenv-workflow) as the default package manager. You may use [pip](https://github.com/tko22/flask-boilerplate/wiki/Using-Pip) if you'd like to. The official docs for pipenv are [here](https://docs.pipenv.org/). However, we will provide commonly used commands here.
 
-# Activating 
+### Activating the Virtual Environment
 You need to always run commands specific to this app inside the virtual environment. Once you start your virtual environment, you should see something like this before your commands `(flask-boilerplate-_rcP-Rlt)`:
 ```
 $ pipenv shell
