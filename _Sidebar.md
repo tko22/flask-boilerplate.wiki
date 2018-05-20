@@ -6,6 +6,7 @@
     - [[Linux Setup]]
     - [[Windows Setup]]
     - [[Docker Setup]]
+    - [[Using Pip]]
 - [[Starting Flask]]
 - [[Database Interactions]]
 - [[Troubleshooting]]
