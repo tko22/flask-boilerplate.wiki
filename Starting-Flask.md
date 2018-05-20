@@ -1,4 +1,4 @@
-# Running Development Server
+# Starting Flask
 Running the development server for Docker is different. Look at the Second section for instructions.
 ## Using the Regular Setup
 To run the server, make sure you are in the root directory. Then, startup the virtual environment and run the server:
