@@ -2,7 +2,7 @@
 This is an minimal but opinionated boilerplate meant for building out simple REST APIs deployed with Heroku primarily used at [Hack4Impact UIUC](https://github.com/hack4impact-uiuc). This app is written in Python 3.6 with Postgres 10 as the chosen data persistance. You can deploy it with another service, like AWS, Google Cloud, or DigitalOcean with Gunicorn and Nginx, but instructions for that are not provided. Included are simple examples and instructions developing with or without Docker are provided. I've also written a <a href="https://medium.freecodecamp.org/docker-development-workflow-a-guide-with-flask-and-postgres-db1a1843044a">blog post</a> about using Docker based on this repository.<br>
  
 ## Getting Started
-First, you must setup install and setup Python and Postgres. [Here]() are the installation docs. Once you are done, look into the structure of the boilerplate and the conventions and examples provided. All of the topics are to your right!
+First, you must setup install and setup Python and Postgres. [Here](https://github.com/tko22/flask-boilerplate/wiki/Installation) are the installation docs. Once you are done, look into the structure of the boilerplate and the conventions and examples provided. All of the topics are to your right!
 
 ## Goal
 The goal of this boilerplate is to allow developers to quickly write their API structured to best practices while giving them flexibility to easily add/change features. Here are the problems this is trying to solve:
