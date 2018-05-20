@@ -41,7 +41,7 @@ postgres=# \q
 
 Let's install pipenv, our virtual environment and package manager.
 ```
-$ pip3 install pipenv
+$ pip install pipenv
 ```
 Now, you install from the `Pipfile`, which describes the list of dependencies. 
 ```
