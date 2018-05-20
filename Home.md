@@ -12,6 +12,6 @@ The goal of this boilerplate is to allow developers to quickly write their API s
 
 3. **Other boilerplates don't provide enough instructions to setup everything.** This includes downloading and installing the databases, connecting them to Flask, etc.
 
-For development, the default way is to use Docker for ease of setup. However, there is documentation for setup without docker <a href='./docs/regular-setup.md'>here.</a> Setup Instructions will be provided below. I've also written a <a href="https://medium.freecodecamp.org/docker-development-workflow-a-guide-with-flask-and-postgres-db1a1843044a">blog post</a> about using Docker based on this repository.<br> 
+For development, the default way is to use Docker for ease of setup. However, there is documentation for setup without docker [here](https://github.com/tko22/flask-boilerplate/wiki/Installation). Setup Instructions will be provided below. I've also written a <a href="https://medium.freecodecamp.org/docker-development-workflow-a-guide-with-flask-and-postgres-db1a1843044a">blog post</a> about using Docker based on this repository.<br> 
 
 
