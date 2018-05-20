@@ -4,7 +4,7 @@ $ git clone https://github.com/tko22/flask-boilerplate.git
 $ cd flask-boilerplate
 $ ./mac_setup.sh
 ```
-Visit [here](./docs/regular-setup.md) for step-by-step instructions on how to setup this up if you'd like to understand how to do it. Otherwise, the script works fine. To run the server, make sure you are in the root directory. Then, startup the virtual environment and run the server:
+Visit [here](https://github.com/tko22/flask-boilerplate/wiki/Step-by-Step-Setup) for step-by-step instructions on how to setup this up if you'd like to understand how to do it. Otherwise, the script works fine. To run the server, make sure you are in the root directory. Then, startup the virtual environment and run the server:
 ```
 $ pipenv shell  # startup virtual environment
 (flask-boilerplate-_rcP-Rlt) bash-3.2$ python manage.py runserver
