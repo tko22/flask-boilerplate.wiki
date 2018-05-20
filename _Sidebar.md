@@ -6,7 +6,7 @@
     - [[Linux Setup]]
     - [[Windows Setup]]
     - [[Docker Setup]]
-- [[Running Dev Server]]
+- [[Starting Flask]]
 - [[Database Interactions]]
 - [[Troubleshooting]]
 - [[Heroku Deployment]]
