@@ -2,7 +2,7 @@
 - [[Home]]
 - [[Installation]]
     - [[Step-by-Step Setup]]
-    - [[Mac]]
+    - [[Mac Setup]]
     - [[Linux Setup]]
     - [[Windows Setup]]
     - [[Docker Setup]]
