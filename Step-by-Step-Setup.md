@@ -4,7 +4,7 @@ This option should be secondary to the <a href='./docs/docker.md'>Docker</a> set
 - Python 3.x
 - pip 9.0
 
-#### If your developing with Windows, ¯\\_(ツ)_/¯  Check out the <a href='./WSL-setup.md'>Windows setup Doc</a>
+#### If your developing with Windows, ¯\\_(ツ)_/¯  Check out the <a href='https://github.com/tko22/flask-boilerplate/wiki/Windows-Setup'>Windows setup Doc</a>
 
 ## Step-by-Step Instructions
 If you prefer to go through step-by-step instructions to understand what's going on, you're at the right place!
