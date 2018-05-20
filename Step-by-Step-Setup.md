@@ -1,5 +1,5 @@
 # Regular Setup 
-This option should be secondary to the <a href='./docs/docker.md'>Docker</a> setup. 
+This option should be secondary to the <a href='https://github.com/tko22/flask-boilerplate/wiki/Docker-Setup'>Docker</a> setup. 
 ### Pre-requisites:
 - Python 3.x
 - pip 9.0
