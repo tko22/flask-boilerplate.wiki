@@ -53,9 +53,9 @@ If you're using Linux or Windows, I'd just use pip:
 pip install pipenv
 ```
 
-Then, setup pipenv for flask-boilerplate:
+Then, install all the dependencies listed by the `Pipfile`:
 ```
-pipenv --python 3.6
+pipenv install
 ```
 That's it! All your dependencies will be installed in your virtualenv. Virtualenv is a tool to create isolated Python environments, which will prevent dependency conflicts with your python projects.
 
