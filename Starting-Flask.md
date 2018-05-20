@@ -10,7 +10,7 @@ If you are using pipenv, you may also run commands without being inside your vir
 ```
 $ pipenv run python manage.py runserver # pipenv run [command]
 ```
-The API should be at http://127.0.0.1:5000/ for you to experience its beauty
+The API should be at http://127.0.0.1:5000/ for you to experience its beauty. If that link doesn't work, try http://localhost:5000 instead.
 
 ## Using Docker
 If you setup this boilerplate using Docker, you must run the Docker Containers itself, not the development server.
