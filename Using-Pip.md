@@ -2,8 +2,12 @@
 Using pip would require a little bit more steps, since you would have to use pip and virtualenv separately. In addition, managing `requirements.txt` can be a pain. For more benefits `pipenv` solves, look at their [documentation](https://docs.pipenv.org/). I'd recommend using Pipenv but if you still haven't changed your mind, here are the instructions. 
 
 Always remember to use the ***same virtual environement***!!!! This is a good practice for any python development. <br>
-First, install virtualenv, create and activate the environment called **venv**:
-```bash
+First, you must generate a `requirements.txt` file listing all the dependencies:
+```
+$ pipenv lock -r
+```
+Then, install virtualenv, create and activate the environment called **venv**:
+```
 $ pip3 install virtualenv
 $ virtualenv -p python3 venv
 $ source venv/bin/activate
