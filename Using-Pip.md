@@ -1,10 +1,10 @@
 ### Using Pip
-Using pip would require a little bit more steps, since you would have to use pip and virtualenv separately. In addition, managing `requirements.txt` can be a pain. For more benefits `pipenv` solves, look at their [documentation](https://docs.pipenv.org/). I'd recommend using Pipenv but if you still haven't changed your mind, here are the instructions. 
+Using pip would require a little bit more steps, since you would have to use pip and virtualenv separately. In addition, managing `requirements.txt` can be a pain. For more benefits `pipenv` solves, look at their [documentation](https://docs.pipenv.org/). I'd recommend using Pipenv but if you still haven't changed your mind, here are the instructions. If you do decide to change, stick to pip and you may delete `Pipfile` and `Pipfile.lock`.
 
 Always remember to use the ***same virtual environement***!!!! This is a good practice for any python development. <br>
 First, you must generate a `requirements.txt` file listing all the dependencies:
 ```
-$ pipenv lock -r
+$ pipenv lock -r > requirements.txt
 ```
 Then, install virtualenv, create and activate the environment called **venv**:
 ```
