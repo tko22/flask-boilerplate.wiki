@@ -5,7 +5,7 @@ If you are using Docker, visit [here](#docker-setup).
 
 If you are not using Docker, the instructions to setup are in the next section.
 ## Regular Setup
-We will be using [pipenv](http://pipenv.org/), the recommended package manager for Python. Instead of having to use virtualenv and pip, Pipenv enforces you to use virtual environments, which is something most experienced python developers already do. This allows newer Python developers to already use great practices in the beginning. For a better understanding and list of commands you can use with pipenv, look into the [official documenation](http://pipenv.org/).
+We will be using [pipenv](http://pipenv.org/), the recommended package manager for Python. Instead of having to use virtualenv and pip, Pipenv enforces you to use virtual environments, which is something most experienced python developers already do. This allows newer Python developers to already use great practices in the beginning and reduces the barrier to entry. For a better understanding and list of commands you can use with pipenv, look into the [official documenation](http://pipenv.org/).
 
 If you have Windows, visit [here](./docs/WSL-setup.md) for setup instructions. 
 
