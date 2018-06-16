@@ -48,6 +48,8 @@ Tim
 >>> email1 = Email(email="tim@gmail.com") # create an Email
 >>> email2 = Email(email="tim.ko@gmail.com")
 >>> p = Person.query.get(2) # query the person who has the email
+>>> p.emails
+[]
 >>> p.emails.append(email1) # add the email to that person 
 # Note: You must add an Email object
 >>> p.emails.append(email2)
