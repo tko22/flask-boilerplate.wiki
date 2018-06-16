@@ -1,5 +1,5 @@
 # Database Interactions
-This doc was written before Docker was implemented in. Check out the <a href="./docker.md">Docker doc<a> before looking through this. 
+This doc was written before Docker was implemented in. Check out the <a href="./docker.md">Docker doc<a> before looking through this. We use [Flask-SQLAlchemy](http://flask.pocoo.org/docs/1.0/patterns/sqlalchemy/) as an Object Relation Mapping(ORM) to Postgres.
 ## Caveats
 * If you are using Docker, always remember to be in the correct container before running these commands
 * If you are in the regular setup, always remember to be in your virtual environment
@@ -56,6 +56,7 @@ Tim
 >>> p.emails
 [<email tim@gmail.com>,<email tim.ko@gmail.com>]
 ```
+For the SQLAlchemy documentation, look [here](http://flask.pocoo.org/docs/1.0/patterns/sqlalchemy/)
 ### Adding Dummy data 
 Eventually, you would want to make POST requests to certain endpoints that would add entries to the database. You can add dummy data through the python CLI. Make sure you're in the right virtualenv. <br> 
 
