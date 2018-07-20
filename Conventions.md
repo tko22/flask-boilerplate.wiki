@@ -8,7 +8,8 @@ app.register_blueprint(main.mod)
 - The **Database** Structure will be defined under ``api/models.py``. Look at the Database Schema Section to know how to update your database. We are using [SQLAlchemy](http://docs.sqlalchemy.org/en/latest/) as our ORM, which allows us to create, query, and filter through the database easily. 
 
 For more Flask Conventions, look at [this](https://github.com/hack4impact-uiuc/wiki/wiki/Flask-API-Conventions)
-
+## Typing
+Typing has been added in python 3 under the [typing](https://docs.python.org/3/library/typing.html) standard module. Static Type checking is also available through [mypy](http://mypy-lang.org/), which is also added to flask-boilerplate. Typing allows developers to easily understand code along with removing typing runtime errors you may face when writing python. Mypy is still in production but I'd still encourage you to add types, especially for method arguments and return values.
 ## Git Flow 
 Before you start making changes, make sure you have the most recently updated version of `master`:
 ```
