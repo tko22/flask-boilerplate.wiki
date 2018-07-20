@@ -29,7 +29,6 @@ If you want to switch to a branch that already exists:
 ```
 git checkout <branch_name>
 ```
-
 Make sure you commit your changes to your own branch! 
 
 Push your code and submit a PR to leave it up for review:
@@ -39,6 +38,13 @@ git push
 This might walk you through some remote branch push settings, just follow what it says. It should only happen the first time you push to a new branch
 
 Then go to this repo on Github, refresh the page, and you should see an option to create a pull request from your branch.
+
+### Squashing Commits
+We want to keep the commit log clean with each commit specifying a modification. This is so we can clearly document the changes done and the reasons for doing so. To squash your commits:
+```
+$ git rebase -i <the commit hash of the commit before the commit you want to squash to>
+```
+This will then open an editor. Remove `pick` from the commits you want to squash and replace it with a `s` or `squash` and save the file. Another editor will open and you can then modify your commit message.
 ## Code Reviews
 It is recommended to:
 1) Keep PRs small and manageable
