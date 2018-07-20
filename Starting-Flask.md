@@ -18,6 +18,12 @@ To start your Postgres and your flask api:
 ```
 $ docker-compose start
 ```
+If you haven't built the images, then:
+```
+$ docker-compose up -d
+```
+`-d` runs it in the background.
+
 To stop them:
 ``` 
 $ docker-compose stop
