@@ -13,7 +13,7 @@ For in-depth information, check out the [Docker Docs](https://docs.docker.com/ge
 We have two Docker Images: 
 - ```app```: Our Flask Application
 - ```postgres```: Postgres Database<br>
-Note: A new directory called ```postgres-data``` will be created. **DO NOT DELETE IT!!** It holds all your data in your database.
+Note: A docker volume will be created to persist the Postgres data. You may remove it by using `docker volume prune`. However, you must remove the container using it (`app`) with the command `docker rm app`.
 ## Setup
 Check if you have installed **Docker** and **Docker-Compose**(Installing Docker on Mac/Windows will automatically install Docker-Compose):
 ```
@@ -25,7 +25,6 @@ docker-compose version 1.17.1, build 6d101fb
 Now build the Docker images(the flask app and postgres database) and setup the database:
 ```
 $ docker-compose up -d
-$ docker-compose exec app python manage.py recreate_db
 ```
 Check if your Docker Containers are running:
 ```
