@@ -4,7 +4,7 @@ This is an minimal but opinionated boilerplate meant for building out simple RES
 Some tools we use: 
 - [pipenv](https://docs.pipenv.org/#) for dependency management
 - [black](https://github.com/ambv/black) for code formatting
-- [mypy](http://mypy-lang.org/) for optional static typing.
+- [mypy](http://mypy-lang.org/) for optional static typing
 
  
 ## Getting Started
