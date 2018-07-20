@@ -24,7 +24,6 @@ docker-compose version 1.17.1, build 6d101fb
 ```
 Now build the Docker images(the flask app and postgres database) and setup the database:
 ```
-$ docker-compose build
 $ docker-compose up -d
 $ docker-compose exec app python manage.py recreate_db
 ```
