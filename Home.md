@@ -8,7 +8,7 @@ Some tools we use:
 
  
 ## Getting Started
-First, you must setup install and setup Python3 and Postgres. [Here](https://github.com/tko22/flask-boilerplate/wiki/Installation) are the installation docs. Once you are done, look into the structure of the boilerplate and the [conventions](https://github.com/tko22/flask-boilerplate/wiki/Conventions) and [simple examples on interacting with the database](https://github.com/tko22/flask-boilerplate/wiki/Troubleshooting) with SQLAlchemy. I've also provided some [common bugs/problems](https://github.com/tko22/flask-boilerplate/wiki/Troubleshooting) I've ran into! All of the topics are to your right!
+First, you must setup install and setup Python3 and Postgres. [Here](https://github.com/tko22/flask-boilerplate/wiki/Installation) are the installation docs. Once you are done, look into the structure of the boilerplate and the [conventions](https://github.com/tko22/flask-boilerplate/wiki/Conventions) and [simple examples on interacting with the database](https://github.com/tko22/flask-boilerplate/wiki/Troubleshooting) with SQLAlchemy. There's also a list of some [common bugs/problems](https://github.com/tko22/flask-boilerplate/wiki/Troubleshooting) I've ran into! All of the topics are to your right!
 
 
 
