@@ -15,6 +15,10 @@ Black is an uncompromising Python code formatter, meaning all code formatting ni
 You may run black before you commit, set up a pre-commit hook, or add it to your code editor and set it to format on save.
 ## Typing
 Typing has been added in python 3 under the [typing](https://docs.python.org/3/library/typing.html) standard module. Static Type checking is also available through [mypy](http://mypy-lang.org/), which is also added to flask-boilerplate. Typing allows developers to easily understand code along with removing typing runtime errors you may face when writing python. Mypy is still in production but I'd still encourage you to add types, especially for method arguments and return values.
+
+## Logging
+Logging is huge. It's the only way to debug changes that happen in production. I've made it such that the logger provides a lot of information including the module it's in, the url that was called, the line number, etc before even showing the message. Flask uses the standard [python logging module](https://docs.python.org/3/library/logging.html). Always use `logger.exception` when logging exceptions. The logs will also be printed in stdout and to the file `api.log` (unless you change it in `app/config.py`.
+
 ## Git Flow 
 Before you start making changes, make sure you have the most recently updated version of `master`:
 ```
