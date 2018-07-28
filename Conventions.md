@@ -3,7 +3,7 @@
 ... Blueprints simplify the application by splitting it under relevant components. To register a Blueprint, you must import it and register it under ```__init__.py```.
 ```
 from api.views import main
-app.register_blueprint(main.mod)
+app.register_blueprint(main.main)
 ```
 - The **Database** Structure will be defined under ``api/models.py``. Look at the Database Schema Section to know how to update your database. We are using [SQLAlchemy](http://docs.sqlalchemy.org/en/latest/) as our ORM, which allows us to create, query, and filter through the database easily. 
 
