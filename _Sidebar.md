@@ -14,4 +14,5 @@
 - [[Heroku Deployment]]
 - [[Conventions]]
 - [[Utility Functions/Classes]]
+- [[Tests]]
 - [[Application Structure]]
