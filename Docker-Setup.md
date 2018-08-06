@@ -1,5 +1,5 @@
 # Docker Setup
-We will be utilizing Docker to provide the same development environment across your team. This will eliminate aggravating environment troubleshooting in different Operating Systems. We will not be using Docker in production since deployment using Heroku is easier.
+We will be utilizing Docker to provide the same development environment across your team. This will eliminate aggravating environment troubleshooting in different Operating Systems. We will not be using Docker in production since deployment using Heroku is easier. The following dockerizes all the components including the flask app. I'd recommend you to just run postgres inside the docker container and run the flask app inside a python virtual environment using pipenv. I wrote about all of this in [Step by step setup instructions](https://github.com/tko22/flask-boilerplate/wiki/Step-by-Step-Installation).
 ## Prereqs
 - [Docker](https://docs.docker.com/engine/installation/#time-based-release-schedule) – if you are running Linux, install the Server version and install [Docker-Compose](https://docs.docker.com/compose/install/#install-compose).
 And that's it! For Mac, you will see a Docker icon on the top bar, indicating that docker is running. 
