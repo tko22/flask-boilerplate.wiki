@@ -14,6 +14,8 @@ Clone the Repository and cd into it
 $ git clone https://github.com/tko22/flask-boilerplate.git
 $ cd flask-boilerplate
 ```
+I would use docker to start a postgres database instead of downloading it on your computer. To do this install Docker and then create a volume and run the postgres 10 container.
+docker run -e POSTGRES_PASSWORD=mysecretpassword -d postgres
 To install Postgres with Homebrew([postgresapp](http://postgresapp.com/) also works). If you are using linux, use your linux distributon's package manager to install postgres:
 ```
 $ brew install postgresql
