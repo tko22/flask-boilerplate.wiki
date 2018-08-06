@@ -19,35 +19,8 @@ I would use docker to start a postgres database instead of downloading it on you
 docker volume create api-db
 docker run -e POSTGRES_PASSWORD=password -e POSTGRES_USER=testusr -e POSTGRES_DB=testdb -d postgres:10
 ```
-Then, do a `docker ps` to see whether your database is running:
+Then, do a `docker ps` to see whether your database is running.
 
-To install Postgres with Homebrew([postgresapp](http://postgresapp.com/) also works). If you are using linux, use your linux distributon's package manager to install postgres:
-```
-$ brew install postgresql
-$ brew link postgresql
-```
-This should start your postgres server:
-```
-$ brew services start postgresql
-```
-To stop:
-```
-$ brew services stop postgresql
-```
-On a separate CLI, check whether you can access the database. Your postgres server must be on in order for this to work:
-```
-$ createdb
-$ psql -h localhost
-# \q
-```
-After installing Postgres, create a user(with name 'testusr' and password 'password') and a database called 'testdb' then grant privileges. We will do this in your CLI:
-```
-$ psql
-# create user testusr with password 'password';
-# create database testdb owner testusr encoding 'utf-8';
-# GRANT ALL PRIVILEGES ON DATABASE testdb TO testusr;
-```
-**Note:** Please replace the user name and password and database name to what you want in your own application. You must change those configurations in ```config.py``` and in ```.env```
 
 We will be using [pipenv](https://docs.pipenv.org/), the officially recommended Python packaging tool from [Python](https://packaging.python.org/tutorials/managing-dependencies/#managing-dependencies). If prefer to use `pip` instead of `pipenv`, look below for instructions. Pipenv is very similar to npm and yarn in Javascript and it automatically creates/manages a virtualenv while adding/removing packages from your `Pipfile`. It also manages and autoloads environment variables and in general, helps developers setup a working environment. 
 
@@ -91,3 +64,35 @@ If you are using pipenv, you may also run commands without being inside your vir
 $ pipenv run python manage.py runserver # pipenv run [command]
 ```
 The API should be at http://127.0.0.1:5000/ for you to experience its beauty
+
+## Using postgres natively
+If you prefer to do so, although I'd discourage this...
+
+
+To install Postgres with Homebrew([postgresapp](http://postgresapp.com/) also works). If you are using linux, use your linux distributon's package manager to install postgres:
+```
+$ brew install postgresql
+$ brew link postgresql
+```
+This should start your postgres server:
+```
+$ brew services start postgresql
+```
+To stop:
+```
+$ brew services stop postgresql
+```
+On a separate CLI, check whether you can access the database. Your postgres server must be on in order for this to work:
+```
+$ createdb
+$ psql -h localhost
+# \q
+```
+After installing Postgres, create a user(with name 'testusr' and password 'password') and a database called 'testdb' then grant privileges. We will do this in your CLI:
+```
+$ psql
+# create user testusr with password 'password';
+# create database testdb owner testusr encoding 'utf-8';
+# GRANT ALL PRIVILEGES ON DATABASE testdb TO testusr;
+```
+**Note:** Please replace the user name and password and database name to what you want in your own application. You must change those configurations in ```config.py``` and in ```.env```
