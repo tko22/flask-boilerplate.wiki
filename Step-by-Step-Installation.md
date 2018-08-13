@@ -17,7 +17,7 @@ $ cd flask-boilerplate
 I would use docker to start a postgres database instead of downloading it on your computer. To do this install Docker and then create a volume and run the postgres 10 container.
 ```
 docker volume create api-db
-docker run -e POSTGRES_PASSWORD=password -e POSTGRES_USER=testusr -e POSTGRES_DB=testdb -d postgres:10
+docker run -e POSTGRES_PASSWORD=password -e POSTGRES_USER=testusr -e POSTGRES_DB=testdb -v flask-app-db:/var/lib/postgresql/data -d postgres:10
 ```
 Then, do a `docker ps` to see whether your database is running.
 
