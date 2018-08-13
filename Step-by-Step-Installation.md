@@ -30,7 +30,7 @@ brew install pipenv
 ```
 If you're using Linux or Windows, I'd just use pip:
 ```
-pip install pipenv
+pip install --user pipenv
 ```
 
 Then, install all the dependencies listed by the `Pipfile`:
