@@ -33,9 +33,10 @@ If you're using Linux or Windows, I'd just use pip:
 pip install --user pipenv
 ```
 
-Then, install all the dependencies listed by the `Pipfile`:
+Then, install all the dependencies listed by the `Pipfile` and those listed under `[dev-packages]`:
 ```
 pipenv install
+pipenv install --dev
 ```
 That's it! All your dependencies will be installed in your virtualenv. Virtualenv is a tool to create isolated Python environments, which will prevent dependency conflicts with your python projects.
 
