@@ -5,6 +5,7 @@ I've provided unit tests in the `tests/` folder, which uses [pytest](https://doc
 
 To run the tests, do:
 ```
+$ pipenv install --dev
 $ pipenv run pytest tests
 ```
 or do `pipenv shell` and blah blah blah
