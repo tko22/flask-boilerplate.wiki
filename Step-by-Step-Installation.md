@@ -16,7 +16,6 @@ $ cd flask-boilerplate
 ```
 I would use docker to start a postgres database instead of downloading it on your computer. To do this install Docker and then create a volume and run the postgres 10 container.
 ```
-docker volume create flask-app-db
 docker run -e POSTGRES_USER=testusr -e POSTGRES_PASSWORD=password -e POSTGRES_DB=testdb -p 5432:5432 -v flask-app-db:/var/lib/postgresql/data postgres:10
 ```
 Then, do a `docker ps` to see whether your database is running.
@@ -37,6 +36,7 @@ Then, install all the dependencies listed by the `Pipfile` and those listed unde
 ```
 pipenv install
 pipenv install --dev
+pipenv run python manage.py recreate_db
 ```
 That's it! All your dependencies will be installed in your virtualenv. Virtualenv is a tool to create isolated Python environments, which will prevent dependency conflicts with your python projects.
 
