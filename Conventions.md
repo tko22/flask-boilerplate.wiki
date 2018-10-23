@@ -5,7 +5,7 @@
 from api.views import main
 app.register_blueprint(main.main)
 ```
-- The **Database** Structure will be defined under ``api/models.py``. Look at the Database Schema Section to know how to update your database. We are using [SQLAlchemy](http://docs.sqlalchemy.org/en/latest/) as our ORM, which allows us to create, query, and filter through the database easily. 
+- The **Database** Structure will be defined under ``api/models/*``. Look at the Database Schema Section to know how to update your database. We are using [SQLAlchemy](http://docs.sqlalchemy.org/en/latest/) as our ORM, which allows us to create, query, and filter through the database easily. 
 
 For more Flask Conventions, look at [this](https://github.com/hack4impact-uiuc/wiki/wiki/Flask-API-Conventions)
 ## Code Formatting
