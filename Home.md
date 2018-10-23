@@ -10,5 +10,9 @@ Some tools we use:
 ## Getting Started
 First, you must setup install and setup Python3 and Postgres. [Here](https://github.com/tko22/flask-boilerplate/wiki/Installation) are the installation docs. Once you are done, look into the structure of the boilerplate and the [conventions](https://github.com/tko22/flask-boilerplate/wiki/Conventions) and [simple examples on interacting with the database](https://github.com/tko22/flask-boilerplate/wiki/Troubleshooting) with SQLAlchemy. There's also a list of some [common bugs/problems](https://github.com/tko22/flask-boilerplate/wiki/Troubleshooting) I've ran into! All of the topics are to your right!
 
-
-
+## Resources
+- [Flask Docs](http://flask.pocoo.org/docs/latest)
+- [Patterns from Flask (I pull a lot from this)](http://flask.pocoo.org/docs/1.0/patterns/)
+- [Flask-SQLAlchemy](http://flask-sqlalchemy.pocoo.org/2.3/)
+- [Different ways to use SQLAlchemy in Flask (we use Flask-Alchemy)](http://flask.pocoo.org/docs/1.0/patterns/sqlalchemy/)
+- [Flask Application Contexts](http://flask.pocoo.org/docs/1.0/appcontext/#creating-an-application-context)
