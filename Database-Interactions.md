@@ -10,8 +10,13 @@ Note: this example is specific to what is initially described in ```models.py```
 – A Table called Person with an attribute called "name"(String) and one-to-many relationship to the table Emails. Another Table called Email has an attribute called "email"(String) and a Foreign Key to Person. 
 ```python
 # import Person and db
->>> from api.models import Person, Email
->>> from api import db
+>>> from api import create_app
+>>> from api.models import db, Person, Email
+
+# create the app and push the app context for db to use in
+# for more info on app context, look here http://flask-sqlalchemy.pocoo.org/2.3/contexts/
+>>> app = create_app()
+>>> app.app_context().push()
 
 # add a Person with name "Tim" and another with name "Tim2"– yes, I'm that narcissistic haha
 >>> person1 = Person(name="Tim")
