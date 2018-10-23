@@ -79,11 +79,14 @@ $ psql
 ```
 
 ## Wiping all Docker Containers and Starting all over again
-If you've given up trying to troubleshoot whatever is going wrong in Docker, here's a way to start all over. First, delete ```postgres-data```:
+If you've given up trying to troubleshoot whatever is going wrong in Docker, here's a way to start all over. 
+
+First, stop the postgres container that you are running. Then, delete the postgres container. I like to just use `docker system prune` to delete all unused containers. Afterwards, we need to delete the volume persisting all of the database data.
 ```
-$ rm -rf postgres-data
+$ docker volume rm flask-app-db
 ```
-Then delete all your related Docker Images and Containers
+
+If you are using docker-compose, then delete all your related Docker Images and Containers
 ```
 $ docker-compose stop
 $ docker-compose rm
