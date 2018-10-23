@@ -71,8 +71,10 @@ $ python
 ```
 You will be at the head directory. Import the Objects you need from ```models.py``` and your database
 ```python
->>> from api.models import Person, Email
->>> from api import db
+>>> from api import create_app
+>>> from api.models import db, Person, Emai
+>>> app = create_app()
+>>> app.app_context().push()
 ```
 Then, make a new Person Object and add it to the database.
 ```python
