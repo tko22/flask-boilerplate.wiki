@@ -17,7 +17,7 @@ if __name__ == "__main__":
 Pretty simple. When you run `python <file name>`, you start the flask server because it sets up `app` and executes `app.run()`. Remember that whenever you run a python file, it runs top to bottom, and it will execute whatever is under [`if __name__ == "__main__"`](https://thepythonguru.com/what-is-if-__name__-__main__/). 
 
 ### Now, obviously, we wouldn't want to put everything in one file...
-You always want your code to flow well and be readable based on the logic and dependencies of your application. For many applications, especially building out REST APIs with Postgres, which was what this boilerplate was intended for, we want to split out the *models*( which describe our interaction with the database tables), as well as splitting out the *endpoints* (based on what the endpoints are written for (authentication, different resources?, etc.)). 
+You always want your code to flow well and be readable based on the logic and dependencies of your application. For many applications, especially building out REST APIs with Postgres, which was what this boilerplate was intended for, we want to split out the **models**( which describe our interaction with the database tables), as well as splitting out the **endpoints** (based on what the endpoints are written for (authentication, different resources?, etc.)). 
 
 Thus, like many other projects, flask-boilerplate puts the entire flask application in a module, which I name `api`. For the reasons mentioned, we should also split up the database model abstractions and the endpoints into `models` and `views` folders. 
 
@@ -51,7 +51,7 @@ As mentioned everywhere in this documentation, we use SQLAlchemy to interact wit
 ```
 db = SQLAlchemy()
 ```
-However, you must be *inside the [flask application context](http://flask.pocoo.org/docs/1.0/appcontext/)*, which keeps track of application-level data (including the app config). This is because Flask-SQLAlchemy looks into the app config and finds `SQLALCHEMY_DATABASE_URI`, which should hold the url to the database and tries to connect to it. This is why we don't import `api.models` outside of `create_app`, since the line `db=SQLALchemy()` is called whenever you import `api.models`. We import it *after* the flask app is instantiated.
+However, you must be **inside the [flask application context](http://flask.pocoo.org/docs/1.0/appcontext/)**, which keeps track of application-level data (including the app config). This is because Flask-SQLAlchemy looks into the app config and finds `SQLALCHEMY_DATABASE_URI`, which should hold the url to the database and tries to connect to it. This is why we don't import `api.models` outside of `create_app`, since the line `db=SQLALchemy()` is called whenever you import `api.models`. We import it **after** the flask app is instantiated.
 
 
 #### [Blueprints](http://flask.pocoo.org/docs/1.0/blueprints/)
