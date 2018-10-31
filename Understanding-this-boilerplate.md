@@ -51,13 +51,15 @@ As mentioned everywhere in this documentation, we use SQLAlchemy to interact wit
 ```
 db = SQLAlchemy()
 ```
-However, you must be **inside the [flask application context](http://flask.pocoo.org/docs/1.0/appcontext/)**, which keeps track of application-level data (including the app config). This is because Flask-SQLAlchemy looks into the app config and finds `SQLALCHEMY_DATABASE_URI`, which should hold the url to the database and tries to connect to it. This is why we don't import `api.models` outside of `create_app`, since the line `db = SQLALchemy()` is called whenever you import `api.models`. **We import it `api.models` the flask app is instantiated.**
+However, you must be **inside the [flask application context](http://flask.pocoo.org/docs/1.0/appcontext/)**, which keeps track of application-level data (including the app config). This is because Flask-SQLAlchemy looks into the app config and finds `SQLALCHEMY_DATABASE_URI`, which should hold the url to the database and tries to connect to it. This is why we don't import `api.models` outside of `create_app`, since the line `db = SQLALchemy()` is called whenever you import `api.models`. **We import it `api.models` the flask app is instantiated.** 
+
+For tests, we setup a temporary postgres database, get it's URL and then set `SQLALCHEMY_DATABASE_URI` in the test app config to be that url... and the process happens over again, but with the [flask test client](http://flask.pocoo.org/docs/1.0/testing/)
 
 
 #### [Blueprints](http://flask.pocoo.org/docs/1.0/blueprints/)
 Blueprints extends the flask app object itself, which we use in the modules inside `views/`, such as `api/views/main.py`. We must tell the flask app instance that we have this blueprint and it's logic, which is through the `app.register_blueprint` function.
 
 ## Conclusion
-To wrap it up, whenever you run `python manage.py runserver` you would create the app (look at `manage.py`), which would instantiate the flask app, setup logging, connect to the database, etc, and then run it (look at the function `runserver` in `manage.py`. It's very similar to the last line of the simple code we have above).
+To wrap it up, whenever you run `python manage.py runserver` you would create the app (look at `manage.py`), which would instantiate the flask app, setup logging, connect to the database, etc, and then run it (look at the function `runserver` in `manage.py`. It's very similar to the last line of the simple code we have above). 
 
 For more on python code structure, look [here](https://docs.python-guide.org/writing/structure/) and for the official documentation on code structure for large applications, look [here](http://flask.pocoo.org/docs/0.12/patterns/packages/)
