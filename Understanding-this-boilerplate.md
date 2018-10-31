@@ -1,3 +1,5 @@
+This page explains the execution flow whenever you start the app.
+
 Let's first look at the most basic flask app
 ```Python
 from flask import Flask
