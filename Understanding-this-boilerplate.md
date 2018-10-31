@@ -24,7 +24,7 @@ Thus, like many other projects, flask-boilerplate puts the entire flask applicat
 ## Python's import system
 So, how do we move the same executions as shown by the initial code and move it over to this new structure?
 
-First, we must understand [python's import system](https://docs.python.org/3/reference/import.html). In python, whenever a folder has `__init__.py`, it is a package. Whenever you import the package, the code in `__init__.py` will be executed. Whenever you import a file, you will also execute whatever is in that file. Remember that python is an interpreted language, meaning that if you provide any code instructions in the file, it will execute. Obviously, if you define functions or classes, they won't execute... but if you have a print statement outside of any defined function/class, it will execute once -- when you import it the first time in the scope of your application's execution. 
+First, we must understand [python's import system](https://docs.python.org/3/reference/import.html). In python, whenever a folder has `__init__.py`, it is a package. Whenever you import the package, the code in `__init__.py` will be executed. Whenever you import a file, you will also execute whatever is in that file. Remember that python is an interpreted language, and if you provide any code instructions in the file, it will execute. Obviously, if you define functions or classes, they won't execute... but if you have a print statement outside of any defined function/class, it will execute once -- when you import it the first time in the scope of your application's execution. 
 
 So, say you had a module mypackage:
 ```
