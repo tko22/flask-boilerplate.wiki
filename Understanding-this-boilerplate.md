@@ -62,4 +62,4 @@ Blueprints extends the flask app object itself, which we use in the modules insi
 ## Conclusion
 To wrap it up, whenever you run `python manage.py runserver` you would create the app (look at `manage.py`), which would instantiate the flask app, setup logging, connect to the database, etc, and then run it (look at the function `runserver` in `manage.py`. It's very similar to the last line of the simple code we have above). 
 
-For more on python code structure, look [here](https://docs.python-guide.org/writing/structure/) and for the official documentation on code structure for large applications, look [here](http://flask.pocoo.org/docs/0.12/patterns/packages/)
+For more on python code structure, look [here](https://docs.python-guide.org/writing/structure/). For the official documentation on code structure for large applications, look [here](http://flask.pocoo.org/docs/0.12/patterns/packages/)
