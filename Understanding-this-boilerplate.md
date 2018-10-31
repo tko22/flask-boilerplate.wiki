@@ -1,4 +1,4 @@
-The goal of this page is to explain the execution flow whenever you start the app.
+The goal of this page is to explain the execution flow whenever you start the app. 
 
 ## Basic app
 Let's first look at the most basic flask app
