@@ -25,12 +25,30 @@ package/
     __init__.py
     app.py
 ```
-When you do `from mymodule import app` the first time, it will execute whatever is in `package/__init__.py` and put the variables, functions, etc into its namespace. 
+When you do `from mymodule import app` the first time, it will execute whatever is in `package/__init__.py` and put the variables, functions, etc into its namespace. If you import other modules (files) in `__init__.py`, they will also be imported and executed.
+
+In this boilerplate, we have 
+```
+api/
+    __init__.py
+    models/
+        __init__.py
+    views/
+        __init__.py
+```
+Inside `api/__init__.py`, we see the function `create_app`. This function creates the app, the same way the simple code above did it, and sets up logging, flask blueprints, database connections, as well as the application configuration (`app.config`). We have different application configurations, which is chosen through the environment variable `FLASK_ENV` and taken from the file `api/config.py`, which describes different types of configurations. Let's dive a little deeper into flask blueprints and the database connection.
+
+#### Database
+As mentioned everywhere, we use SQLAlchemy to interact with postgres. It wraps SQL tables as Python objects so we easily and safely work with the database, instead of injecting SQL commands. [Flask-SQLALchemy](http://flask-sqlalchemy.pocoo.org/latest) simplifies the connection process by allowing us to connect to postgres with 
+```
+db = SQLAlchemy()
+```
+However, you must be *inside the [flask application context](http://flask.pocoo.org/docs/1.0/appcontext/)*, which keeps track of application-level data (including the app config) because Flask-SQLAlchemy looks into the app config and finds the value of the key `SQLALCHEMY_DATABASE_URI` and tries to connect to that url. This is why we don't import `api.models` outside of `create_app`, since the line `db=SQLALchemy()` is called whenever you import 
 
 
+#### [Blueprints](http://flask.pocoo.org/docs/1.0/blueprints/)
+Blueprints extends the flask app object itself, which we use in the modules inside `views/`, such as `api/views/main.py`. We must tell the flask app instance that we have this blueprint and it's logic, which is through the `app.register_blueprint` function.
 
-
+To wrap it up, whenever you run `python manage.py runserver` you would create the app (look at `manage.py`), which would instantiate the flask app, setup logging, connect to the database, etc, and then run it (look at the function `runserver` in `manage.py`. It's very similar to the last line of the simple code we have above).
 
 For more on python code structure, look [here](https://docs.python-guide.org/writing/structure/) and for the official documentation on code structure for large applications, look [here](http://flask.pocoo.org/docs/0.12/patterns/packages/)
-
-(when and where we connect to the db, how the flask app is instantiated, etc)
