@@ -14,7 +14,7 @@ def hello_world():
 if __name__ == "__main__":
      app.run()
 ```
-Pretty simple. When you run `python <file name>`, you start the flask server because it sets up `app` and executes `app.run()`. Remember that whenever you run a python file, it runs top to bottom, and it will execute whatever is under [`if __name__ == "__main__"`](https://thepythonguru.com/what-is-if-__name__-__main__/). 
+Pretty simple code... When you run `python <file name>`, you start the flask server because it sets up `app` and executes `app.run()`. Remember that whenever you run a python file, it runs top to bottom, and it will execute whatever is under [`if __name__ == "__main__"`](https://thepythonguru.com/what-is-if-__name__-__main__/). 
 
 ## Now, obviously, we wouldn't want to put everything in one file...
 You always want your code to flow well and be readable based on the logic and dependencies of your application. For many applications, especially building out REST APIs with Postgres, which was what this boilerplate was intended for, we want to split out the **models**( which describe our interaction with the database tables), as well as splitting out the **endpoints** (based on what the endpoints are written for (authentication, different resources?, etc.)). 
