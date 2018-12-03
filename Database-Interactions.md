@@ -1,5 +1,5 @@
 # Database Interactions
-This doc was written before Docker was implemented in. Check out the <a href="./docker.md">Docker doc<a> before looking through this. We use [Flask-SQLAlchemy](http://flask.pocoo.org/docs/1.0/patterns/sqlalchemy/) as an Object Relation Mapping(ORM) to Postgres.
+This doc was written before Docker was implemented in. Check out the <a href="./docker.md">Docker doc<a> before looking through this. We use [Flask-SQLAlchemy](http://flask.pocoo.org/docs/1.0/patterns/sqlalchemy/) as an Object Relation Mapping(ORM) to Postgres. Look into the Hack4Impact UIUC wiki for more [database basics](https://github.com/hack4impact-uiuc/wiki/wiki/Databases)
 ## Caveats
 * If you are using Docker, always remember to be in the correct container before running these commands
 * If you are in the regular setup, always remember to be in your virtual environment
