@@ -1,4 +1,4 @@
-**Note: I've moved away from pipenv because of problems described in the installation page of this wiki. Feel free to [import the requirements.txt file to pipenv](https://pipenv.readthedocs.io/en/latest/basics/#importing-from-requirements-txt)**
+**Note: I've moved away from pipenv because of problems described in the installation page of this wiki. Feel free to [import the requirements.txt file to pipenv](https://pipenv.readthedocs.io/en/latest/basics/#importing-from-requirements-txt). This page is deprecated.**
 
 This boilerplate uses [pipenv](https://docs.pipenv.org/basics/#example-pipenv-workflow) as the default package manager. You may use [pip](https://github.com/tko22/flask-boilerplate/wiki/Using-Pip) if you'd like to. The official docs for pipenv are [here](https://docs.pipenv.org/). However, we will provide commonly used commands here.
 
