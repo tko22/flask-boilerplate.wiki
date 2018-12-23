@@ -15,3 +15,5 @@ If you have a Mac, you can either run the setup script or follow the [step by st
 
 We used to use pipenv but many problems occurred with it (different dev environments, different python versions, docker, etc) so I've *switched back to using virtualenv and pip*. my previous reasoning of using pipenv..
 > We will be using [pipenv](http://pipenv.org/), the recommended package manager for Python. Instead of having to use virtualenv and pip, Pipenv enforces you to use virtual environments, which is something most experienced python developers already do. This allows newer Python developers to already use great practices in the beginning and reduces the barrier to entry. For a better understanding and list of commands you can use with pipenv, look into the [official documenation](http://pipenv.org/).
+
+If you'd like to use pipenv, follow the instructions to import from a `requirements.txt` file.
