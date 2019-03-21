@@ -12,6 +12,7 @@
 - [[Database Interactions]]
 - [[Troubleshooting]]
 - [[Heroku Deployment]]
+- [[Zeit Now Deployment]]
 - [[Conventions]]
 - [[Utility Functions/Classes]]
 - [[Tests]]
