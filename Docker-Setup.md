@@ -139,4 +139,8 @@ Remove
 $ docker system prune
 ```
 
+Show all stopped Docker containers
+```
+$ docker ps -a | grep Exit
+```
 
